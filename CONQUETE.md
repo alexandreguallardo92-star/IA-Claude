@@ -3,14 +3,19 @@
 ## État
 | Étape | Statut |
 |---|---|
-| 0 — Add-on Blender (`etape0_blender/`) | v0.1 livrée, **à tester** (maison, tour, rocher) |
+| 0 — Add-on Blender (`etape0_blender/`) | **abandonné** (décision du 19/12/2026), code gardé pour archive |
 | 1 — Environnement | à faire |
 | 2 — Systèmes Verse | à faire |
 | 3 — HUD | à faire |
 | 4 — Personnages | à faire |
 | 5 — Finitions | à faire |
 
-## Choix techniques
+## Méthode pour les modèles 3D et les images
+- Plus d'add-on maison. Pour chaque modèle 3D ou image : Claude écrit le prompt, l'utilisateur le passe à **ChatGPT**
+  (meilleur modèle dispo, accès « Astra »), puis renvoie le résultat à Claude, qui vérifie qu'il est prêt pour UEFN.
+- Style de toute l'île : **médiéval-fantastique coloré**, lisible, à la Fortnite.
+
+## Choix techniques (encore valables sans l'add-on)
 - **Échelle** : 1 unité Blender = 1 m = 100 cm UEFN. Export FBX « FBX Units Scale ». Pivot au sol, au centre.
   Repères : joueur 1,9 m, étage 3,2 m, case Fortnite 5,12 m.
 - **Matériaux partagés** `M_CQ_*` (Pierre, Bois, Platre, Toit, Roche, Mousse, Metal, Sombre, Banniere) : les mêmes pour tous
@@ -37,4 +42,4 @@
 - Ajouter un type = 3 fonctions `x_p1/x_p2/x_p3` dans `gens.py` + une ligne dans `GENS` et `CHAMPS`.
 
 ## Prochaine action
-Tester l'add-on (voir `etape0_blender/LISEZMOI.md`) → corrections → générateurs suivants (rempart, château, pont, arbre).
+Étape 1 : concept art de la carte via ChatGPT → plan des régions → kit de pièces modulaires.
