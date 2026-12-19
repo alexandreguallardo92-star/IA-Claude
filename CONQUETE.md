@@ -15,6 +15,10 @@
   (meilleur modèle dispo, accès « Astra »), puis renvoie le résultat à Claude, qui vérifie qu'il est prêt pour UEFN.
 - Style de toute l'île : **médiéval-fantastique coloré**, lisible, à la Fortnite.
 
+## Règles de travail (cloud)
+- Aucune clé API, aucun service externe payant : travailler comme en local.
+- Rien qui tourne en continu : pas de tâche planifiée, de boucle, de webhook ni de serveur laissé allumé.
+
 ## Choix techniques (encore valables sans l'add-on)
 - **Échelle** : 1 unité Blender = 1 m = 100 cm UEFN. Export FBX « FBX Units Scale ». Pivot au sol, au centre.
   Repères : joueur 1,9 m, étage 3,2 m, case Fortnite 5,12 m.
